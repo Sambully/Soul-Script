@@ -1,0 +1,21 @@
+name = "week-13-offline"
+compatibility_date = "2023-12-01"
+main = "src/index.ts"
+[assets]
+directory = "./dist"
+
+[vars]
+DATABASE_URL="prisma://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqd3RfaWQiOjEsInNlY3VyZV9rZXkiOiJza19BenZtUnc4TElQY25FQnhWWTJzVF8iLCJhcGlfa2V5IjoiMDFLQTFKNUhGNFRWRVZLRFExM0ZTOTkwQkUiLCJ0ZW5hbnRfaWQiOiJjMWU5NTU5NWRmNzczZWI0OGUwNGQ1MWNlMmRmYTNmNWY5ZDIwNmI2YTY1MTMwNWQyZTAxZTJiNDhiZmY2ZTQ4IiwiaW50ZXJuYWxfc2VjcmV0IjoiYTc5OTlkYWUtMjE0Yi00MTg2LWEwY2EtYjA0NmNlNjc1MzQzIn0.P3fkNdr0_CD3OTttM0u0WQ0DvTNhU1b5XfswMYmitNg"
+JWT_TOKEN = "Secret"
+# [[kv_namespaces]]
+# binding = "MY_KV_NAMESPACE"
+# id = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# [[r2_buckets]]
+# binding = "MY_BUCKET"
+# bucket_name = "my-bucket"
+
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "my-database"
+# database_id = ""
